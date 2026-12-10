@@ -1,1 +1,1 @@
-"""Paket inti KalkulusKu: parsing aman, perhitungan integral, dan penyusunan langkah."""
+"""Paket core: logika kalkulus murni (tanpa Streamlit)."""
