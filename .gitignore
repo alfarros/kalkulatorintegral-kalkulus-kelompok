@@ -1,7 +1,21 @@
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+*.egg-info/
 .pytest_cache/
+
+# Virtual Environments
 .venv/
 venv/
-.streamlit/secrets.toml
-.claude/
+env/
+
+# Environment & Local Config
+.env
+.env.local
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
